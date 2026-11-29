@@ -1,0 +1,11 @@
+student_id,student_name,maths,science,english,total,average,grade,result
+101,Arun,88,92,85,265,88.33,A,Pass
+102,Bala,76,81,79,236,78.67,B,Pass
+103,Charan,95,89,94,278,92.67,A+,Pass
+104,Deepa,68,74,71,213,71.0,B,Pass
+105,Elakiya,91,96,90,277,92.33,A+,Pass
+106,Farhan,54,62,58,174,58.0,D,Pass
+107,Gayathri,83,87,80,250,83.33,A,Pass
+108,Harish,39,45,42,126,42.0,E,Pass
+109,Indhu,72,69,77,218,72.67,B,Pass
+110,Kavin,28,41,33,102,34.0,F,Needs Improvement
