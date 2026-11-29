@@ -81,15 +81,17 @@ After successful execution, the program generates the following files inside the
 - "subject_averages.png" – Bar chart showing average marks by subject.
 - "top_5_students.png" – Chart showing the top five students based on average marks.
 
-Screenshots
+Screenshots :
 
-Subject Average Chart
+## Screenshots
 
-"Subject Average Chart" (outputs/subject_averages.png)
+### Subject Average Chart
 
-Top 5 Students
+![Subject Average Chart](./outputs/subject_averages.png)
 
-"Top 5 Students" (outputs/top_5_students.png)
+### Top 5 Students
+
+![Top 5 Students](./outputs/top_5_students.png)
 
 Grading System
 
